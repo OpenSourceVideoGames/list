@@ -78,6 +78,7 @@ A selection of major game studios, publishers, etc.:
 * [c4](https://github.com/kenrick95/c4) - Connect Four game, with AI, in HTML/CSS/JS. [Play it now!](https://kenrick95.github.io/c4/)
 * [Desperate Gods](https://github.com/David20321/FTJ) - Free online board game that was designed to be played just like a board game in real-life: no rules are enforced by the computer. [Play it now!](http://www.wolfire.com/desperate-gods)
 * [Green Mahjong](https://github.com/danbeck/green-mahjong) - Solitaire mahjong game done in HTML/CSS/JS.
+* [Klondike Solitaire](https://github.com/ShahriarSaeik/klondike-solitaire) - Klondike solitaire card game in one HTML file, with draw 1 or 3, solver-checked deals, a daily deal and hints. [Play it now!](https://webgame.fun/game/klondike-solitaire)
 * [Kriegspiel](https://github.com/binarymax/kriegspiel) - The game of imperfect information, the Kriegspiel chess variant.
 * [Lichess](https://github.com/ornicar/lila) - Free chess game using HTML5 & websockets, built with Scala, Play 2.1, MongoDB and Elasticsearch. [Play it now!](http://lichess.org/)
 * [Patzer](https://github.com/SikamikanikoBG/patzer) - Self-hosted Chess.com alternative: play vs Stockfish or a friend, game review for your Chess.com & Lichess games, AI coach on your own LLM (Ollama/vLLM), in one Docker container.
