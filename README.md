@@ -253,6 +253,7 @@ A selection of major game studios, publishers, etc.:
 
 ## Clicker
 
+* [Antimatter Dimensions](https://github.com/IvarK/AntimatterDimensionsSourceCode) - Incremental idle game about making antimatter. [Play it now!](https://ivark.github.io/AntimatterDimensions/)
 * [Particle Clicker](https://github.com/particle-clicker/particle-clicker) - Addictive incremental game that teaches players the history of high energy particle physics. [Play it now!](http://cern.ch/particle-clicker)
 
 ## Point and Click
