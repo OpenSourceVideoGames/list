@@ -78,6 +78,7 @@ A selection of major game studios, publishers, etc.:
 * [c4](https://github.com/kenrick95/c4) - Connect Four game, with AI, in HTML/CSS/JS. [Play it now!](https://kenrick95.github.io/c4/)
 * [Checkers](https://github.com/codethejason/checkers) - Checkers in JavaScript, play against the computer. [Play it now!](http://codethejason.github.io/checkers/index.html)
 * [Desperate Gods](https://github.com/David20321/FTJ) - Free online board game that was designed to be played just like a board game in real-life: no rules are enforced by the computer. [Play it now!](http://www.wolfire.com/desperate-gods)
+* [FreecellJS](https://github.com/gitbrent/FreecellJS) - FreeCell solitaire in the browser. [Play it now!](https://gitbrent.github.io/FreecellJS/demo/FreecellJS.html)
 * [Green Mahjong](https://github.com/danbeck/green-mahjong) - Solitaire mahjong game done in HTML/CSS/JS.
 * [Klondike Solitaire](https://github.com/ShahriarSaeik/klondike-solitaire) - Klondike solitaire card game in one HTML file, with draw 1 or 3, solver-checked deals, a daily deal and hints. [Play it now!](https://webgame.fun/game/klondike-solitaire)
 * [Kriegspiel](https://github.com/binarymax/kriegspiel) - The game of imperfect information, the Kriegspiel chess variant.
