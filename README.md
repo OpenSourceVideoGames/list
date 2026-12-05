@@ -81,6 +81,7 @@ A selection of major game studios, publishers, etc.:
 * [Klondike Solitaire](https://github.com/ShahriarSaeik/klondike-solitaire) - Klondike solitaire card game in one HTML file, with draw 1 or 3, solver-checked deals, a daily deal and hints. [Play it now!](https://webgame.fun/game/klondike-solitaire)
 * [Kriegspiel](https://github.com/binarymax/kriegspiel) - The game of imperfect information, the Kriegspiel chess variant.
 * [Lichess](https://github.com/ornicar/lila) - Free chess game using HTML5 & websockets, built with Scala, Play 2.1, MongoDB and Elasticsearch. [Play it now!](http://lichess.org/)
+* [Online-Go](https://github.com/online-go/online-go.com) - Free online Go server, play live, correspondence and puzzles against people or bots. [Play it now!](https://online-go.com/)
 * [Patzer](https://github.com/SikamikanikoBG/patzer) - Self-hosted Chess.com alternative: play vs Stockfish or a friend, game review for your Chess.com & Lichess games, AI coach on your own LLM (Ollama/vLLM), in one Docker container.
 * [Riichi Advanced](https://github.com/EpicOrange/riichi_advanced) - Free online mahjong client that supports many different mahjong variants and crazy house rules. (That's mahjong as in the 4-player rummy-family game, not the solitaire variant.) [Play it now!](https://riichiadvanced.com/)
 * [Mahjong-Treff](https://github.com/Christel-Mett/mahjong-live2_multiplayer) - Multiplayer Mahjong battle game. Play against real opponents in your browser with score ranking. [Play it now!](https://mahjong-treff.de)
