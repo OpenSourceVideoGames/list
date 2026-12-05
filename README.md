@@ -254,6 +254,7 @@ A selection of major game studios, publishers, etc.:
 ## Clicker
 
 * [Particle Clicker](https://github.com/particle-clicker/particle-clicker) - Addictive incremental game that teaches players the history of high energy particle physics. [Play it now!](http://cern.ch/particle-clicker)
+* [Trimps](https://github.com/Trimps/Trimps.github.io) - Incremental idle game where tiny creatures gather resources and fight. [Play it now!](https://trimps.github.io/)
 
 ## Point and Click
 
