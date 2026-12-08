@@ -76,11 +76,14 @@ A selection of major game studios, publishers, etc.:
 * [3D Hartwing Chess Set](https://github.com/juliangarnier/3D-Hartwig-chess-set) - 3D chess game done in HTML/CSS/JS. [Play it now!](http://codepen.io/juliangarnier/full/BsIih)
 * [AI Axis & Allies](https://github.com/hayneian000/axis-allies-ai) - Axis & Allies-style strategy board game in the browser, with 1942 Second Edition rules, hot-seat multiplayer and LLM-driven AI opponents. [Play it now!](https://hayneian000.github.io/axis-allies-ai/)
 * [c4](https://github.com/kenrick95/c4) - Connect Four game, with AI, in HTML/CSS/JS. [Play it now!](https://kenrick95.github.io/c4/)
+* [Checkers](https://github.com/codethejason/checkers) - Checkers in JavaScript, play against the computer. [Play it now!](http://codethejason.github.io/checkers/index.html)
 * [Desperate Gods](https://github.com/David20321/FTJ) - Free online board game that was designed to be played just like a board game in real-life: no rules are enforced by the computer. [Play it now!](http://www.wolfire.com/desperate-gods)
+* [FreecellJS](https://github.com/gitbrent/FreecellJS) - FreeCell solitaire in the browser. [Play it now!](https://gitbrent.github.io/FreecellJS/demo/FreecellJS.html)
 * [Green Mahjong](https://github.com/danbeck/green-mahjong) - Solitaire mahjong game done in HTML/CSS/JS.
 * [Klondike Solitaire](https://github.com/ShahriarSaeik/klondike-solitaire) - Klondike solitaire card game in one HTML file, with draw 1 or 3, solver-checked deals, a daily deal and hints. [Play it now!](https://webgame.fun/game/klondike-solitaire)
 * [Kriegspiel](https://github.com/binarymax/kriegspiel) - The game of imperfect information, the Kriegspiel chess variant.
 * [Lichess](https://github.com/ornicar/lila) - Free chess game using HTML5 & websockets, built with Scala, Play 2.1, MongoDB and Elasticsearch. [Play it now!](http://lichess.org/)
+* [Online-Go](https://github.com/online-go/online-go.com) - Free online Go server, play live, correspondence and puzzles against people or bots. [Play it now!](https://online-go.com/)
 * [Patzer](https://github.com/SikamikanikoBG/patzer) - Self-hosted Chess.com alternative: play vs Stockfish or a friend, game review for your Chess.com & Lichess games, AI coach on your own LLM (Ollama/vLLM), in one Docker container.
 * [Riichi Advanced](https://github.com/EpicOrange/riichi_advanced) - Free online mahjong client that supports many different mahjong variants and crazy house rules. (That's mahjong as in the 4-player rummy-family game, not the solitaire variant.) [Play it now!](https://riichiadvanced.com/)
 * [Mahjong-Treff](https://github.com/Christel-Mett/mahjong-live2_multiplayer) - Multiplayer Mahjong battle game. Play against real opponents in your browser with score ranking. [Play it now!](https://mahjong-treff.de)
@@ -161,6 +164,7 @@ A selection of major game studios, publishers, etc.:
 * [Super Mario Bros](https://github.com/martindrapeau/backbone-game-engine) - Super Mario Bros level one written with Backbone Game Engine. [Play it now!](http://martindrapeau.github.io/backbone-game-engine/super-mario-bros/index.html)
 * [Survivor](https://github.com/scottschiller/SURVIVOR) - Playable HTML + CSS + JavaScript remake of a space-based "shoot-'em-up" arcade game for Atari / Commodore 64 from 1982, including a level editor and design tool. [Play it now!](http://www.schillmania.com/survivor/)
 * [Tower Game](https://github.com/iamkun/tower_game) - Stack moving blocks into a tower in this HTML5 arcade game. [Play it now!](https://iamkun.github.io/tower_game)
+* [T-Rex Runner](https://github.com/wayou/t-rex-runner) - The Chrome offline dinosaur game, rebuilt in HTML5. [Play it now!](https://wayou.github.io/t-rex-runner/)
 * [WPilot](https://github.com/jfd/wpilot) - A browser-based remake of the famous XPilot game, built with NodeJS and HTML5
 * [zedinvaders](https://github.com/salvatorecapolupo/zedinvaders) - Game is based on our original comic ZED, seen inside "zero-episode" called "Game Over".
 * [FullScreenMario](https://github.com/FullScreenShenanigans/FullScreenMario/) – a free HTML 5 remake of Super Mario Bros with additional features.
@@ -254,7 +258,9 @@ A selection of major game studios, publishers, etc.:
 
 ## Clicker
 
+* [Antimatter Dimensions](https://github.com/IvarK/AntimatterDimensionsSourceCode) - Incremental idle game about making antimatter. [Play it now!](https://ivark.github.io/AntimatterDimensions/)
 * [Particle Clicker](https://github.com/particle-clicker/particle-clicker) - Addictive incremental game that teaches players the history of high energy particle physics. [Play it now!](http://cern.ch/particle-clicker)
+* [Trimps](https://github.com/Trimps/Trimps.github.io) - Incremental idle game where tiny creatures gather resources and fight. [Play it now!](https://trimps.github.io/)
 
 ## Point and Click
 
