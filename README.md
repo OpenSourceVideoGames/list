@@ -182,6 +182,7 @@ A selection of major game studios, publishers, etc.:
 * [Diablo JS](https://github.com/mitallast/diablo-js) - Isometric minimal-code style game at html5 canvas and javascript.  [Play it now!](http://mitallast.github.io/diablo-js/)
 * [Roguish](https://github.com/CamHenlin/Roguish) - RPG/Rogue-like game created in JavaScript.
 * [Room for Change](https://github.com/antionio/game-off-2013) - Randomly generated action RPG.
+* [The Lost Storm](https://github.com/marginsystems/the-lost-storm) - 3D isometric action RPG in Three.js and TypeScript, with loot, a passive skill tree and three voiced acts. [Play it now!](https://theloststorm.com/play/)
 
 ## MMORPG
 
