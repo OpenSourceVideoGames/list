@@ -152,7 +152,7 @@ A selection of major game studios, publishers, etc.:
 * [PolyBranch](https://github.com/gbatha/PolyBranch) - Minimalist 3D game. Dodging branches may seem easy at first, but how long can you hold up as you approach terminal velocity? [Play it now!](http://gregbatha.com/branches/)
 * [Protocol 390](https://github.com/josegallegos07/game-off-2013) - To survive in People's Park, you must supply the prophet with change.
 * [Pusula Arena](https://github.com/cxkki/pusula-arena) - Fight through six waves or duel a friend on one keyboard in this 3D pirate brawler built with Three.js. [Play it now!](https://cxkki.github.io/pusula-arena/)
-- [Radius Raid](https://github.com/jackrugile/radius-raid-js13k) - Space-themed shoot 'em up from js13kGames 2013: blast waves of enemies, with 13 enemy types and 5 powerups. [Play it now!](https://js13kgames.com/entries/radius-raid)
+* [Radius Raid](https://github.com/jackrugile/radius-raid-js13k) - Space-themed shoot 'em up from js13kGames 2013: blast waves of enemies, with 13 enemy types and 5 powerups. [Play it now!](https://js13kgames.com/entries/radius-raid)
 * [Raging Gardens](https://github.com/petarov/game-off-2012) - Javascript/HTML5 web browser game where a hungry (ninja) rabbit farts too often.
 * [Release Cycles](https://github.com/RothschildGames/release-cycles) - Abstract racing game where you fight against the clock and the computer to get as far as you can in a product's life-cycle.
 * [Save The Forest](https://github.com/softvar/save-the-forest) - Save the burning forest! [Play it now!](http://js13kgames.com/games/save-the-forest/index.html)
