@@ -405,9 +405,10 @@ A selection of major game studios, publishers, etc.:
 
 ## Racing
 
+* [Pixel Wheels](https://github.com/agateau/pixelwheels) - A top-down retro racing game.
+* [Spirited Drive](https://github.com/BytesNRust/spirited-drive) - Reimplementation of The Need for Speed SE (1996), played with the data of your own CD, as shipped or with weather and night racing.
 * [Stunt Rally](https://github.com/stuntrally/stuntrally) - Rally game with Track Editor, based on VDrift and OGRE.
 * [SuperTuxKart](https://github.com/supertuxkart/stk-code) - Free 3D kart racing game featuring open source mascots.
-* [Pixel Wheels](https://github.com/agateau/pixelwheels) - A top-down retro racing game.
 
 ## Programming
 
