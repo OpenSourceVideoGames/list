@@ -19,7 +19,7 @@ This repository is a curated Markdown list, not an application. Most work here i
 Only add a repository when all of the following are true:
 
 - It is actually a game, game-related project, or game engine/framework suitable for this list.
-- The source code is publicly available.
+- The source code is publicly available. A missing LICENSE file is not a problem and is not a reason to reject an entry.
 - The repository is relevant to the target section.
 - The title in `README.md` should match the repository or project name as presented by the project, with obvious cosmetic cleanup when needed.
 
