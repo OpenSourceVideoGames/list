@@ -33,7 +33,7 @@ Do not add entries that are:
 ## Play It Now Policy
 
 - Add a `Play it now!` link only when there is a real public playable page.
-- A playable link should let a user launch or access the game directly, not just view the repository, store page, or documentation.
+- A playable link should let a user launch or access the game directly, not just view the repository, store page, or documentation. For native (non-browser) games, a link to the official binaries, such as the GitHub Releases page, counts as a valid playable link.
 - If no suitable public playable link exists, omit `Play it now!`.
 - Re-check playable links carefully for VR entries, because many repositories are source-only student or prototype projects.
 
