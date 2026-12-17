@@ -47,7 +47,7 @@ When adding implementation details:
 
 ## Sorting and Formatting
 
-- Keep entries alphabetically sorted by visible project name within their section.
+- Keep entries alphabetically sorted by visible project name within their section. This is mandatory: insert new entries in their correct alphabetical position, and when a section is not sorted, sort the whole section in the same pull request.
 - Follow existing Markdown bullet style exactly: `* [Name](url) - Description.`
 - Preserve existing punctuation and sentence casing patterns around neighboring entries.
 - Remove unnecessary hyphens from names when the repository README or project branding clearly uses a spaced or plain form instead.
