@@ -174,6 +174,8 @@ A selection of major game studios, publishers, etc.:
 * [Survivor](https://github.com/scottschiller/SURVIVOR) - Playable HTML + CSS + JavaScript remake of a space-based "shoot-'em-up" arcade game for Atari / Commodore 64 from 1982, including a level editor and design tool. [Play it now!](http://www.schillmania.com/survivor/)
 * [T-Rex Runner](https://github.com/wayou/t-rex-runner) - The Chrome offline dinosaur game, rebuilt in HTML5. [Play it now!](https://wayou.github.io/t-rex-runner/)
 * [Tower Game](https://github.com/iamkun/tower_game) - Stack moving blocks into a tower in this HTML5 arcade game. Written in JavaScript. [Play it now!](https://iamkun.github.io/tower_game)
+* [Trick or Take](https://github.com/zicojiao/trick-or-take) - Multiplayer Halloween party web game built with vanilla Canvas 2D, Agora RTC voice chat, and Cloudflare Workers edge. [Play it now!](https://trickortake.com)
+* [Wave Rider Nusantara](https://github.com/abusofianid/game-wave-rider-nusantara) - Arcade-style endless runner inspired by Indonesian culture, featuring the legendary character Gatotkaca and traditional Batik patterns. Web version built with React and JavaScript. [Play it now!](https://waveridernusantara.web.id)
 * [WPilot](https://github.com/jfd/wpilot) - A browser-based remake of the famous XPilot game, built with NodeJS and HTML5
 * [zedinvaders](https://github.com/salvatorecapolupo/zedinvaders) - Game is based on our original comic ZED, seen inside "zero-episode" called "Game Over".
 
