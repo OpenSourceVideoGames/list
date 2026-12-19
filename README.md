@@ -327,6 +327,7 @@ A selection of major game studios, publishers, etc.:
 * [Wannabe Tempest](https://github.com/awlzac/wbt) - Tempest(80's arcade game) clone in Java, and a small project for playing with git.
 * [Witch Blast](https://github.com/Cirrus-Minor/witchblast) - Roguelite dungeon crawl shooter similar to The Binding of Isaac.
 * [Pocket Broomball](https://codeberg.org/dulvui/pocket-broomball) - The world's first broomball video game
+* [XPilot TNG](https://github.com/birgander2/XPilot-TNG) - Modernized SDL3 fork of the classic 90s multiplayer space combat game XPilot, featuring improved graphics, smartbots, and voice chat. [Play it now!](https://github.com/birgander2/XPilot-TNG/releases)
 
 ## FPS
 * [AntWare](https://github.com/YamanQD/AntWare) - A made-from-scratch computer-components-themed 3D shooter.
