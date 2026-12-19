@@ -214,6 +214,7 @@ A selection of major game studios, publishers, etc.:
 * [Cube Engine](https://github.com/Nurgak/Cube-engine) - 3D engine completely written in HTML5 without OpenGL. [Play it now!](http://nurgak.github.io/Cube-engine/)
 * [Project Cube](https://github.com/B-Train04/Project-Cube) - Voxel game based on Minecraft made with HTML5. [Play it now!](https://b-train04.github.io/Project-Cube/projectCube/index.html)
 * [Robot Rooms](https://github.com/architsch/youngjin/tree/main/robot-rooms) - Multiplayer voxel sandbox world of rooms to build, explore and chat in, made with Three.js. [Play it now!](https://app.thingspool.net/?ref=osvg-list)
+* [Sandboxels](https://github.com/R74nCom/sandboxels) - Falling-sand experimentation game with over 500 materials to play with. [Play it now!](https://sandboxels.r74n.com/)
 * [Sandspiel](https://github.com/MaxBittker/sandspiel) - Falling-sand cellular automata game built with Rust, WebAssembly and WebGL. [Play it now!](https://sandspiel.club/)
 
 ## Puzzle
