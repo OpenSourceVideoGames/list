@@ -16,6 +16,7 @@ Help: [MarkDown Help](https://help.github.com/articles/github-flavored-markdown)
 - [Browser-Based](#user-content-browser-based)
   - [Boardgame](#user-content-boardgame)
   - [Arcade](#user-content-arcade)
+  - [Rhythm](#user-content-rhythm)
   - [FPS](#user-content-fps)
   - [RPG](#user-content-rpg)
   - [MMORPG](#user-content-mmorpg)
@@ -182,6 +183,10 @@ A selection of major game studios, publishers, etc.:
 * [Wave Rider Nusantara](https://github.com/abusofianid/game-wave-rider-nusantara) - Arcade-style endless runner inspired by Indonesian culture, featuring the legendary character Gatotkaca and traditional Batik patterns. Web version built with React and JavaScript. [Play it now!](https://waveridernusantara.web.id)
 * [WPilot](https://github.com/jfd/wpilot) - A browser-based remake of the famous XPilot game, built with NodeJS and HTML5
 * [zedinvaders](https://github.com/salvatorecapolupo/zedinvaders) - Game is based on our original comic ZED, seen inside "zero-episode" called "Game Over".
+
+## Rhythm
+
+* [Bemuse](https://github.com/bemusic/bemuse) - Online rhythm game playing songs in [BMS](https://github.com/wcko87/beatoraja-english-guide/wiki/BMS-Overview) format. [Play it now!](https://bemuse.ninja/)
 
 ## FPS
 
