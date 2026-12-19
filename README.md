@@ -358,6 +358,7 @@ A selection of major game studios, publishers, etc.:
 * [Urban Terror](https://github.com/FrozenSand/ioq3-for-UrbanTerror-4) - Free multiplayer first person shooter that will run on any Quake III Arena compatible engine. The game data is freeware and distributed separately.
 * [Warsow](https://github.com/Warsow/qfusion) - Fast-paced FPS in a futuristic cartoonish world.
 * [Skin Deep](https://github.com/blendogames/SkinDeep) - Skin Deep is an immersive first-person shooter about sneaking, subverting, and sabotaging.
+* [Xonotic](https://github.com/xonotic/xonotic) - Addictive arena-style first person shooter with crisp movement and a wide array of weapons. [Play it now!](https://xonotic.org/download/)
 
 
 ## MMORPG
