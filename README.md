@@ -371,6 +371,7 @@ A selection of major game studios, publishers, etc.:
 * [OpenEnroth](https://github.com/OpenEnroth/OpenEnroth) - Open reimplementation of Might and Magic 6 7 8 game engine. Written on C++. [Play it now!](https://github.com/OpenEnroth/OpenEnroth/releases)
 * [OpenMW](https://github.com/OpenMW/openmw) - Reimplementation of the Morrowind game engine.
 * [Overgrowth](https://github.com/WolfireGames/overgrowth) - Become an acrobatic ninja rabbit!
+* [Shattered Pixel Dungeon](https://github.com/00-Evan/shattered-pixel-dungeon) - Open source traditional roguelike dungeon crawler based on the source code of Pixel Dungeon by Watabou. [Play it now!](https://github.com/00-Evan/shattered-pixel-dungeon/releases)
 * [The Legend of Zelda: Mystery of Solarus DX](https://github.com/christopho/zsdx) - sequel to The Legend of Zelda: A Link to the Past released on the SNES, written in lua and created with the [Solarus](https://github.com/christopho/solarus) engine
 * [Tuxemon](https://github.com/Tuxemon/Tuxemon) - Pokemon inspired game
 * [Valyria Tear](https://github.com/Bertram25/ValyriaTear) - Single-player medieval-fantasy 2D J-RPG.
