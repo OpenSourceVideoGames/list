@@ -30,6 +30,7 @@ Help: [MarkDown Help](https://help.github.com/articles/github-flavored-markdown)
 - [Native](#user-content-native)
   - [Action](#user-content-action-1)
   - [Arcade](#user-content-arcade-1)
+  - [Rhythm](#user-content-rhythm-1)
   - [FPS](#user-content-fps-1)
   - [MMORPG](#user-content-mmorpg-1)
   - [RPG](#user-content-rpg-1)
@@ -330,6 +331,15 @@ A selection of major game studios, publishers, etc.:
 * [Wannabe Tempest](https://github.com/awlzac/wbt) - Tempest(80's arcade game) clone in Java, and a small project for playing with git.
 * [Witch Blast](https://github.com/Cirrus-Minor/witchblast) - Roguelite dungeon crawl shooter similar to The Binding of Isaac.
 * [Pocket Broomball](https://codeberg.org/dulvui/pocket-broomball) - The world's first broomball video game
+
+<a id="user-content-rhythm-1"></a>
+
+## Rhythm
+
+* [LR2oraja](https://github.com/wcko87/lr2oraja/tree/lr2oraja) - [BMS player](https://github.com/wcko87/beatoraja-english-guide/wiki/BMS-Overview), fork of [beatoraja](https://github.com/exch-bms2/beatoraja) (popular BMS player) using Lunatic Rave 2 (LR2) gauges and judge.
+* [LR2oraja \~Endless Dream\~](https://github.com/seraxis/lr2oraja-endlessdream) - BMS player, fork of LR2oraja with additional features. [Play it now!](https://github.com/seraxis/lr2oraja-endlessdream/releases)
+* [osu!](https://github.com/ppy/osu) - Free-to-win rhythm game: click circles, drag sliders and spin spinners in time with the music. [Play it now!](https://osu.ppy.sh/home/download)
+* [StepMania](https://github.com/stepmania/stepmania) - Cross-platform dance rhythm game. [Play it now!](https://www.stepmania.com/download/)
 
 ## FPS
 * [AntWare](https://github.com/YamanQD/AntWare) - A made-from-scratch computer-components-themed 3D shooter.
