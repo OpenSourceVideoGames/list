@@ -78,6 +78,7 @@ A selection of major game studios, publishers, etc.:
 * [c4](https://github.com/kenrick95/c4) - Connect Four game, with AI, in HTML/CSS/JS. [Play it now!](https://kenrick95.github.io/c4/)
 * [Checkers](https://github.com/codethejason/checkers) - Checkers in JavaScript, play against the computer. [Play it now!](http://codethejason.github.io/checkers/index.html)
 * [Chessort](https://github.com/SebaCalvino/Cadalado.com/tree/main/games/chessort) - Browser chess game with solo play and online rooms. [Play it now!](https://cadalado.com/ajedrez)
+* [Daily Word Hunt](https://github.com/s87343472/daily-word-hunt) - Free browser daily word search (find-the-word). New puzzle every day, themed series, print packs. [Play it now!](https://words.sagasu.art/)
 * [Desperate Gods](https://github.com/David20321/FTJ) - Free online board game that was designed to be played just like a board game in real-life: no rules are enforced by the computer. [Play it now!](http://www.wolfire.com/desperate-gods)
 * [FreecellJS](https://github.com/gitbrent/FreecellJS) - FreeCell solitaire in the browser. [Play it now!](https://gitbrent.github.io/FreecellJS/demo/FreecellJS.html)
 * [Green Mahjong](https://github.com/danbeck/green-mahjong) - Solitaire mahjong game done in HTML/CSS/JS.
