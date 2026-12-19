@@ -449,6 +449,7 @@ A selection of major game studios, publishers, etc.:
 * [Blackvoxel](https://github.com/Blackvoxel/Blackvoxel) - Sandbox game based on a molecular voxel interaction engine. Written in C++.
 * [Blip](https://github.com/bliporg/blip) - Blip (ex Cubzh) is a platform where players and creators come together to build, play, and share unique gaming experiences. An open-source alternative to Roblox. written in C and Lua. [Play it now!](https://store.steampowered.com/app/1386770/Blip_Open_Alpha/)
 * [Craft](https://github.com/fogleman/Craft) - Simple Minecraft clone written in C using modern OpenGL.
+* [Cubyz](https://github.com/PixelGuys/Cubyz) - Open voxel simulation game in active development with building, crafting and survival mechanics. [Play it now!](https://github.com/PixelGuys/Cubyz/releases)
 * [Endless Sky](https://github.com/endless-sky/endless-sky) - Space trading and combat game similar to the classic Escape Velocity series.
 * [Freeminer](https://github.com/freeminer/freeminer) - Sandbox game inspired by Minecraft.
 * [Minecraft](https://github.com/fogleman/Minecraft) - Simple Minecraft-inspired demo written in [Python](https://www.python.org/) and [Pyglet](http://www.pyglet.org/).
