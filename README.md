@@ -347,6 +347,7 @@ A selection of major game studios, publishers, etc.:
 * [Unvanquished](https://github.com/Unvanquished/Unvanquished) - Fast-paced, futuristic FPS with RTS elements.
 * [Warsow](https://github.com/Warsow/qfusion) - Fast-paced FPS in a futuristic cartoonish world.
 * [Skin Deep](https://github.com/blendogames/SkinDeep) - Skin Deep is an immersive first-person shooter about sneaking, subverting, and sabotaging.
+* [Xonotic](https://github.com/xonotic/xonotic) - Addictive arena-style first person shooter with crisp movement and a wide array of weapons. [Play it now!](https://xonotic.org/download/)
 
 
 ## MMORPG
