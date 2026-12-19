@@ -89,6 +89,7 @@ A selection of major game studios, publishers, etc.:
 * [Riichi Advanced](https://github.com/EpicOrange/riichi_advanced) - Free online mahjong client that supports many different mahjong variants and crazy house rules. (That's mahjong as in the 4-player rummy-family game, not the solitaire variant.) [Play it now!](https://riichiadvanced.com/)
 * [Mahjong-Treff](https://github.com/Christel-Mett/mahjong-live2_multiplayer) - Multiplayer Mahjong battle game. Play against real opponents in your browser with score ranking. [Play it now!](https://mahjong-treff.de)
 * [Welcome To The Moon Companion](https://github.com/Cheshiriks/Welcome-To-The-Moon-Companion) - A companion app for independently completing all 8 scenarios of the board game Welcome to the Moon. [Play it now!](https://cheshiriks.github.io/WelcomeToTheMoonCompanion/)
+* [Wolfcha](https://github.com/oil-oil/wolfcha) - AI-powered Werewolf (Mafia) social deduction game where you take one seat and AI players fill the rest. Built with Next.js and TypeScript. [Play it now!](https://wolf-cha.com)
 
 
 ## Arcade
