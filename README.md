@@ -303,6 +303,7 @@ A selection of major game studios, publishers, etc.:
 
 ## Action
 * [Man of Steel](https://github.com/ProdiG66/ManOfSteel) - Open-source Unreal Engine 5 prototype featuring Superman gameplay mechanics like flight, heat vision, and basic combat.
+* [OpenLiberty](https://github.com/openfw-game/OpenLiberty) - Open-world game on the Godot Engine that aims to reimplement Grand Theft Auto III by loading the original game files at runtime. Requires a copy of GTA III.
 * [OpenTomb](https://github.com/opentomb/OpenTomb) - An open-source Tomb Raider 1-5 engine remake.
 
 ## Arcade
