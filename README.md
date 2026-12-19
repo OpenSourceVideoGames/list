@@ -215,6 +215,7 @@ A selection of major game studios, publishers, etc.:
 * [Project Cube](https://github.com/B-Train04/Project-Cube) - Voxel game based on Minecraft made with HTML5. [Play it now!](https://b-train04.github.io/Project-Cube/projectCube/index.html)
 * [Robot Rooms](https://github.com/architsch/youngjin/tree/main/robot-rooms) - Multiplayer voxel sandbox world of rooms to build, explore and chat in, made with Three.js. [Play it now!](https://app.thingspool.net/?ref=osvg-list)
 * [Sandspiel](https://github.com/MaxBittker/sandspiel) - Falling-sand cellular automata game built with Rust, WebAssembly and WebGL. [Play it now!](https://sandspiel.club/)
+* [The Human Box](https://github.com/1homsi/thehumanbox) - Browser civilization sandbox where tribes invent their own languages, cultures and beliefs. [Play it now!](https://thehumanbox.com)
 
 ## Puzzle
 
