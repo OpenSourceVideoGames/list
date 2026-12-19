@@ -79,6 +79,7 @@ A selection of major game studios, publishers, etc.:
 * [Checkers](https://github.com/codethejason/checkers) - Checkers in JavaScript, play against the computer. [Play it now!](http://codethejason.github.io/checkers/index.html)
 * [Chessort](https://github.com/SebaCalvino/Cadalado.com/tree/main/games/chessort) - Browser chess game with solo play and online rooms. [Play it now!](https://cadalado.com/ajedrez)
 * [Desperate Gods](https://github.com/David20321/FTJ) - Free online board game that was designed to be played just like a board game in real-life: no rules are enforced by the computer. [Play it now!](http://www.wolfire.com/desperate-gods)
+* [Duet (Veiled Dominion)](https://github.com/Loptr-Lab/duet-solo-hackathon) - Open-source asymmetric chess variant with an inverted win condition — the game ends when your transformed piece loses control, not when your immobile king is threatened. Includes an AI opponent, remote multiplayer, and an optional fog-of-war mode. [Play it now!](https://duet.loptrlab.com/)
 * [FreecellJS](https://github.com/gitbrent/FreecellJS) - FreeCell solitaire in the browser. [Play it now!](https://gitbrent.github.io/FreecellJS/demo/FreecellJS.html)
 * [Green Mahjong](https://github.com/danbeck/green-mahjong) - Solitaire mahjong game done in HTML/CSS/JS.
 * [Klondike Solitaire](https://github.com/ShahriarSaeik/klondike-solitaire) - Klondike solitaire card game in one HTML file, with draw 1 or 3, solver-checked deals, a daily deal and hints. [Play it now!](https://webgame.fun/game/klondike-solitaire)
