@@ -19,7 +19,7 @@ This repository is a curated Markdown list, not an application. Most work here i
 Only add a repository when all of the following are true:
 
 - It is actually a game, game-related project, or game engine/framework suitable for this list.
-- The source code is publicly available. A missing LICENSE file is not a problem and is not a reason to reject an entry.
+- The repository contains publicly available source code (including open-source engines, clients, reimplementations, or source-only releases where game assets, content, or other components remain proprietary or freeware). A missing LICENSE file is not a problem and is not a reason to reject an entry.
 - The repository is relevant to the target section.
 - The title in `README.md` should match the repository or project name as presented by the project, with obvious cosmetic cleanup when needed.
 
@@ -27,7 +27,7 @@ Do not add entries that are:
 
 - Duplicates of existing items.
 - Clearly unrelated to games.
-- Closed-source games with only marketing pages.
+- Closed-source games with no publicly available source code (such as repositories or links with only marketing pages, binaries, or documentation).
 - Entries placed in the wrong category just because they use a certain language or engine.
 
 ## Play It Now Policy
@@ -56,7 +56,7 @@ When adding implementation details:
 
 Before opening or updating a PR:
 
-1. Confirm the repository is genuinely open source and game-related.
+1. Confirm the repository contains publicly available source code and is game-related (having open-source engine or client code is sufficient even if game assets or other parts are not open source).
 2. Confirm it is not already present elsewhere in `README.md`.
 3. Confirm the section is correct.
 4. Confirm alphabetical ordering.
