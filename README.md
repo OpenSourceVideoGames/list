@@ -408,6 +408,7 @@ A selection of major game studios, publishers, etc.:
 * [HFT Mario Party](https://github.com/amiruqdah/mario-party) - a remixed local multiplayer reimagining of the original Mario      Bros.
 * [ReTux](https://github.com/retux-game/retux) - Platformer game inspired by SuperTux. [Play it now!](https://github.com/retux-game/retux/releases)
 * [Sky Engine](https://github.com/ilenburg/game-engine) - Custom engine 2D platform game made with OpenGL.
+* [Super Bombinhas](https://github.com/victords/super-bombinhas) - Retro platformer game. [Play it now!](https://github.com/victords/super-bombinhas/releases)
 * [The Legend of Edgar](https://github.com/riksweeney/edgar) - 2D platform game with a persistent world.
 * [The Secret Chronicles of Dr. M.](https://github.com/Secretchronicles/TSC) - A 2D platform game in classic style.
 * [SuperTux](https://github.com/SuperTux/supertux) - Classic 2D jump'n'run sidescroller with Tux.
