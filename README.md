@@ -422,6 +422,7 @@ A selection of major game studios, publishers, etc.:
 
 ## Sandbox
 
+* [Cubyz](https://github.com/PixelGuys/Cubyz) - Open voxel simulation game in active development with building, crafting and survival mechanics. Licensed under GPL3. [Play it now!](https://github.com/PixelGuys/Cubyz/releases)
 * [FUE5](https://github.com/FUE5BASE/FUE5) - technically now it is some sort of tech demo. Written in UE5, C++. [video](https://tinyurl.com/FUE5-Trailer)
 * [Blackvoxel](https://github.com/Blackvoxel/Blackvoxel) - Sandbox game based on a molecular voxel interaction engine. Written in C++.
 * [Blip](https://github.com/bliporg/blip) - Blip (ex Cubzh) is a platform where players and creators come together to build, play, and share unique gaming experiences. An open-source alternative to Roblox. written in C and Lua. [Play it now!](https://store.steampowered.com/app/1386770/Blip_Open_Alpha/)
