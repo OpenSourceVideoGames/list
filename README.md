@@ -355,6 +355,7 @@ A selection of major game studios, publishers, etc.:
 * [Smokin' Guns](https://github.com/smokin-guns/SmokinGuns) - Semi-realistic simulation of the "Old West's" great atmosphere.
 * [Turtle Arena](https://github.com/Turtle-Arena/turtle-arena-code) - Third-person action game using the Spearmint engine.
 * [Unvanquished](https://github.com/Unvanquished/Unvanquished) - Fast-paced, futuristic FPS with RTS elements.
+* [Urban Terror](https://github.com/FrozenSand/ioq3-for-UrbanTerror-4) - Free multiplayer first person shooter that will run on any Quake III Arena compatible engine. The game data is freeware and distributed separately.
 * [Warsow](https://github.com/Warsow/qfusion) - Fast-paced FPS in a futuristic cartoonish world.
 * [Skin Deep](https://github.com/blendogames/SkinDeep) - Skin Deep is an immersive first-person shooter about sneaking, subverting, and sabotaging.
 
