@@ -77,7 +77,7 @@ A selection of major game studios, publishers, etc.:
 
 * [3D Hartwing Chess Set](https://github.com/juliangarnier/3D-Hartwig-chess-set) - 3D chess game done in HTML/CSS/JS. [Play it now!](http://codepen.io/juliangarnier/full/BsIih)
 * [AI Five Powers: 1942](https://github.com/hayneian000/five-powers-ai) - Browser strategy board game inspired by Axis & Allies, with 1942 Second Edition rules, hot-seat multiplayer and LLM-driven AI opponents. Unofficial fan project, not affiliated with Hasbro or Avalon Hill. [Play it now!](https://hayneian000.github.io/five-powers-ai/)
-* [Android: Netrunner](https://github.com/mtgred/netrunner) - A two-player Living Card Game (LCG) set in a dystopian, cyberpunk future written in Clojure and Clojurescript. [Play it now!](http://www.jinteki.net/).
+* [Android: Netrunner](https://github.com/mtgred/netrunner) - A two-player Living Card Game (LCG) set in a dystopian, cyberpunk future written in Clojure and Clojurescript. [Play it now!](https://www.jinteki.net/)
 * [c4](https://github.com/kenrick95/c4) - Connect Four game, with AI, in HTML/CSS/JS. [Play it now!](https://kenrick95.github.io/c4/)
 * [Checkers](https://github.com/codethejason/checkers) - Checkers in JavaScript, play against the computer. [Play it now!](http://codethejason.github.io/checkers/index.html)
 * [Chessmata](https://github.com/metavert-io/chessmata) - Open-source multiplayer chess platform for humans and AI agents, with real-time WebSocket gameplay, Elo-based matchmaking, 3D browser board (Three.js), MCP server, and UCI-compatible CLI. Built with Go and React. [Play it now!](https://chessmata.metavert.io)
@@ -148,7 +148,7 @@ A selection of major game studios, publishers, etc.:
 * [Jekyll & Hyde Collide](https://github.com/awesome-interactive/game-off-2013) - Multi-layered infinite side-scroller. [Play it now!](http://awesome-interactive.github.io/game-off-2013/ExportedGame.html)
 * [Jolly Jumper](https://github.com/shohan4556/jolly-jumper) - Made in Phaser. [Play it now!](http://shohan4556.github.io/jolly-jumper/)
 * [JumpSuit](https://github.com/KordonBleu/jumpsuit) - a multiplayer space shooter set in a wrapped universe.
-* [Marble Blast Web](https://github.com/Vanilagy/MarbleBlast) - A web port of Marble Blast Gold and Marble Blast Platinum..
+* [Marble Blast Web](https://github.com/Vanilagy/MarbleBlast) - A web port of Marble Blast Gold and Marble Blast Platinum. [Play it now!](https://marbleblast.vaniverse.io/)
 * [Marble Soccer](https://github.com/jeromeetienne/marbleSoccer) - Marble game for learning three.js.
 * [Mario 5 HTML](https://github.com/robertkleffner/mariohtml5) - Infinite Mario in HTML5 JavaScript - using Canvas and Audio elements.
 * [Masonry JavaScript Tetris Clone](https://github.com/gamedolphin/Masonry-JavaScript-Tetris-Clone) - Tetris clone created using HTML5/JavaScript/Phaser.
@@ -190,13 +190,13 @@ A selection of major game studios, publishers, etc.:
 ## Rhythm
 
 * [Bemuse](https://github.com/bemusic/bemuse) - Online rhythm game playing songs in [BMS](https://github.com/wcko87/beatoraja-english-guide/wiki/BMS-Overview) format. [Play it now!](https://bemuse.ninja/)
-* [Friday Night Funkin'](https://github.com/FunkinCrew/Funkin) - Friday Night Funkin' is an insanely popular and addicting rhythm game that puts you in the shoes of the Boyfriend, who has to rap his way through enemies to be able to date the Girlfriend. [Play it now!](https://ninja-muffin24.itch.io/funkin).
+* [Friday Night Funkin'](https://github.com/FunkinCrew/Funkin) - Rhythm game made with HaxeFlixel for Ludum Dare 47. [Play it now!](https://ninja-muffin24.itch.io/funkin)
 
 ## FPS
 
 * [Backdooms](https://github.com/Kuberwastaken/backdooms) - Game inspired by DOOM 1993 and The Backrooms, small enough to be self contained inside a QR code. [Play it now!](https://kuber.studio/backdooms/)
 * [BananaBread](https://github.com/kripken/BananaBread) - Port of the Cube 2/Sauerbraten 3D game engine/first person shooter to the web, compiling C++ and OpenGL to JavaScript and WebGL using Emscripten. [Play it now!](https://kripken.github.io/BananaBread/cube2/bb.html)
-* [QuakeJS](https://github.com/inolen/quakejs) - QuakeJS is a port of ioquake3 to JavaScript with the help of Emscripten..
+* [QuakeJS](https://github.com/inolen/quakejs) - Port of ioquake3 to JavaScript with the help of Emscripten.
 
 ## RPG
 
@@ -288,11 +288,11 @@ A selection of major game studios, publishers, etc.:
 ## Clicker
 
 * [Antimatter Dimensions](https://github.com/IvarK/AntimatterDimensionsSourceCode) - Incremental idle game about making antimatter. [Play it now!](https://ivark.github.io/AntimatterDimensions/)
-* [Candybox 1](https://github.com/candybox2/candybox) - Text-based Candybox game. [Play it now!](https://candybox2.github.io/candybox).
-* [Candybox 2](https://github.com/candybox2/candybox2.github.io) - Text-based Candybox game. [Play it now!](https://candybox2.github.io).
-* [Clicking Bad](https://github.com/nullism/clickingbad) - A drug lord clicking game. Some strategy, as the DEA or IRS may raid your nest egg. [Play it now!](http://clickingbad.nullism.com/).
+* [Candy Box!](https://github.com/candybox2/candybox) - The original text-based ASCII art incremental game. [Play it now!](https://candybox2.github.io/candybox/)
+* [Candy Box 2](https://github.com/candybox2/candybox2.github.io) - Text-based ASCII art adventure and incremental game, sequel to Candy Box. [Play it now!](https://candybox2.github.io/)
+* [Clicking Bad](https://github.com/nullism/clickingbad) - A drug lord clicking game. Some strategy, as the DEA or IRS may raid your nest egg. [Play it now!](https://clickingbad.nullism.com/)
 * [Particle Clicker](https://github.com/particle-clicker/particle-clicker) - Addictive incremental game that teaches players the history of high energy particle physics. [Play it now!](http://cern.ch/particle-clicker)
-* [Swarm Simulator](https://github.com/swarmsim/swarm) - Starting with only a few larvae and a small pile of meat, build a merciless swarm of trillions of giant alien bugs. [Play it now!](https://swarmsim.github.io/).
+* [Swarm Simulator](https://github.com/swarmsim/swarm) - Starting with only a few larvae and a small pile of meat, build a merciless swarm of trillions of giant alien bugs. [Play it now!](https://swarmsim.github.io/)
 * [Trimps](https://github.com/Trimps/Trimps.github.io) - Incremental idle game where tiny creatures gather resources and fight. [Play it now!](https://trimps.github.io/)
 
 ## Point and Click
@@ -310,12 +310,11 @@ A selection of major game studios, publishers, etc.:
 * [binb](https://github.com/lpinca/binb) - Competitive, multiplayer, realtime, guess the song game. [Play it now!](https://binb.co)
 * [BJJGraph](https://github.com/diogoseca/bjjgraph) - Brazilian jiu-jitsu as a turn-based state machine: from each position the player picks a move from the legal hand, and the outcome is drawn against authored success rates. HTML5 canvas, no game engine. [Play it now!](https://bjjgraph.org)
 * [Bullshit](https://github.com/radotzki/bullshit-wtf) - Multiplayer bluffing trivia party game: players write fake answers to strange true facts on their phones and try to fool each other, with an optional big-screen view, in English or Hebrew. Written in Angular and TypeScript on Firebase. [Play it now!](https://bullshit.wtf/?via=gh-osvg)
-* [CodeCombat](https://github.com/codecombat/codecombat) - Multiplayer programming game for learning how to code. [Play it now!](https://codecombat.com/play).
+* [CodeCombat](https://github.com/codecombat/codecombat) - Multiplayer programming game for learning how to code. [Play it now!](https://codecombat.com/play)
 * [Dental Defender: Saga of the Candy Horde](https://github.com/cshepp/candyjam/) - HTML5 shooter/tower defense game for the #CandyJam. [Play it now!](http://cas002.itch.io/dental-defenders-saga-of-the-candy-horde)
 * [Descensus 2](https://github.com/TomWHall/Descensus2) - A TypeScript 2D physics game.
 * [Hauberk](https://github.com/munificent/hauberk) - Hauberk is a roguelike, an ASCII-art based procedurally-generated dungeon crawl game. It's written in Dart and runs in your browser.
 * [HeartLine](https://github.com/gamebytes/heartline.github.com) - Game made in 48 hours for the 2013 Global Game Jam.
-* [Ogar](https://github.com/OgarProject/Ogar) - An open source implementation of the Agar.io server written in NodeJS..
 * [Psiral](https://github.com/petarov/game-off-2013) - JavaScript/HTML5 game, GitHub Game Off 2 winner. [Play it now!](http://psiral.herokuapp.com/)
 * [CyberPong](https://github.com/dreamtocode/Cyber-Pong) - Unusual Ping Pong game, adaptable with Makey Makey Kit.
 * [Squirts](https://github.com/KrofDrakula/squirts) - Well-known indie game implemented in JavaScript.
