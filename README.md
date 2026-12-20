@@ -503,6 +503,7 @@ A selection of major game studios, publishers, etc.:
 * [FreeCol](https://github.com/FreeCol/freecol) - Turn-based strategy game based on Colonization, similar to Civilization, where the objective is to create an independent nation.
 * [Harris](https://github.com/ec429/harris) - Strategy game based around the actions of RAF Bomber Command in the Second World War.
 * [Hedgewars](https://github.com/hedgewars/hw) - A turn based strategy, artillery, action and comedy game.
+* [JA2-Stracciatella](https://github.com/ja2-stracciatella/ja2-stracciatella) - A re-implementation of Jagged Alliance 2, a turn based tactical role-playing squad combat game.
 * [KaM Remake](https://github.com/Kromster80/kam_remake) - RTS game remake of “Knights and Merchants”  written in Delphi from scratch.
 * [KeeperRL](https://github.com/miki151/keeperrl) - Roguelike dungeon builder inspired by Dwarf Fortress.
 * [Last Colony](https://github.com/adityaravishankar/last-colony) - RTS game with both a single player campaign mode as well as a multiplayer mode, created entirely in HTML5 and JavaScript. [Play it now!](http://www.adityaravishankar.com/projects/games/lastcolony/)
