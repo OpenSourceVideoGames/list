@@ -362,14 +362,14 @@ A selection of major game studios, publishers, etc.:
 ## FPS
 * [AntWare](https://github.com/YamanQD/AntWare) - A made-from-scratch computer-components-themed 3D shooter.
 * [AssaultCube](https://github.com/assaultcube/AC) - Total conversion of Wouter van Oortmerssen's FPS called Cube.
-* [AssaultCube Reloaded](https://github.com/acreloaded/acr) - AssaultCube Reloaded (first-person-shooter game).
+* [AssaultCube Reloaded](https://github.com/acreloaded/acr) - First-person shooter based on AssaultCube with new features and gameplay changes.
 * [dhewm 3](https://github.com/dhewm/dhewm3) - dhewm 3 is a cross-platform Doom 3 GPL source port.
 * [ET Legacy](https://github.com/etlegacy/etlegacy) - ET: Legacy is an open source project based on the code of Wolfenstein: Enemy Territory which was released in 2010 under the terms of the GPLv3 license.
 * [Farbrausch demo tools](https://github.com/OpenSourceVideoGames/fr_public) - .kkrieger beta game in 96kb [Play it now!](https://web.archive.org/web/20100304155706/http://www.theprodukkt.com/kkrieger#20)
 * [Freedoom](https://github.com/freedoom/freedoom) - Free software FPS based on the classic Doom engine.
 * [GlPortal](https://github.com/GlPortal/glPortal) - A modern 3D game and engine with portals written in C++.
 * [ioquake3](https://github.com/ioquake/ioq3) - The free software FPS engine that can be used to play Quake 3, or make your own game.
-* [iortcw](https://github.com/iortcw/iortcw) - Merge of ioquake3 features and fixes into RTCW code bases.
+* [iortcw](https://github.com/iortcw/iortcw) - Merge of ioquake3 features and fixes into the Return to Castle Wolfenstein code base.
 * [LWJake2](https://github.com/flibitijibibo/LWJake2) - LWJGL port of Quake 2.
 * [Nazi Zombies: Portable](https://github.com/nzp-team/nzportable) - Call of Duty: Zombies "de-make" powered by various enhanced forks of the Quake engine. Also playable in the browser via WebGL. [Play it now!](https://github.com/nzp-team/nzportable/releases)
 * [OpenLara](https://github.com/XProger/OpenLara) - Tomb Raider open-source engine [Play it now!](http://xproger.info/projects/OpenLara/)
