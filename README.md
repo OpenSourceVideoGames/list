@@ -148,6 +148,7 @@ A selection of major game studios, publishers, etc.:
 * [Jekyll & Hyde Collide](https://github.com/awesome-interactive/game-off-2013) - Multi-layered infinite side-scroller. [Play it now!](http://awesome-interactive.github.io/game-off-2013/ExportedGame.html)
 * [Jolly Jumper](https://github.com/shohan4556/jolly-jumper) - Made in Phaser. [Play it now!](http://shohan4556.github.io/jolly-jumper/)
 * [JumpSuit](https://github.com/KordonBleu/jumpsuit) - a multiplayer space shooter set in a wrapped universe.
+* [Marble Blast Web](https://github.com/Vanilagy/MarbleBlast) - A web port of Marble Blast Gold and Marble Blast Platinum..
 * [Marble Soccer](https://github.com/jeromeetienne/marbleSoccer) - Marble game for learning three.js.
 * [Mario 5 HTML](https://github.com/robertkleffner/mariohtml5) - Infinite Mario in HTML5 JavaScript - using Canvas and Audio elements.
 * [Masonry JavaScript Tetris Clone](https://github.com/gamedolphin/Masonry-JavaScript-Tetris-Clone) - Tetris clone created using HTML5/JavaScript/Phaser.
@@ -194,6 +195,7 @@ A selection of major game studios, publishers, etc.:
 
 * [Backdooms](https://github.com/Kuberwastaken/backdooms) - Game inspired by DOOM 1993 and The Backrooms, small enough to be self contained inside a QR code. [Play it now!](https://kuber.studio/backdooms/)
 * [BananaBread](https://github.com/kripken/BananaBread) - Port of the Cube 2/Sauerbraten 3D game engine/first person shooter to the web, compiling C++ and OpenGL to JavaScript and WebGL using Emscripten. [Play it now!](https://kripken.github.io/BananaBread/cube2/bb.html)
+* [QuakeJS](https://github.com/inolen/quakejs) - QuakeJS is a port of ioquake3 to JavaScript with the help of Emscripten..
 
 ## RPG
 
@@ -285,6 +287,8 @@ A selection of major game studios, publishers, etc.:
 ## Clicker
 
 * [Antimatter Dimensions](https://github.com/IvarK/AntimatterDimensionsSourceCode) - Incremental idle game about making antimatter. [Play it now!](https://ivark.github.io/AntimatterDimensions/)
+* [Candybox 1](https://github.com/candybox2/candybox) - Text-based Candybox game. [Play it now!](https://candybox2.github.io/candybox).
+* [Candybox 2](https://github.com/candybox2/candybox2.github.io) - Text-based Candybox game. [Play it now!](https://candybox2.github.io).
 * [Clicking Bad](https://github.com/nullism/clickingbad) - A drug lord clicking game. Some strategy, as the DEA or IRS may raid your nest egg. [Play it now!](http://clickingbad.nullism.com/).
 * [Particle Clicker](https://github.com/particle-clicker/particle-clicker) - Addictive incremental game that teaches players the history of high energy particle physics. [Play it now!](http://cern.ch/particle-clicker)
 * [Swarm Simulator](https://github.com/swarmsim/swarm) - Starting with only a few larvae and a small pile of meat, build a merciless swarm of trillions of giant alien bugs. [Play it now!](https://swarmsim.github.io/).
