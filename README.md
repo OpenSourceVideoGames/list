@@ -396,9 +396,11 @@ A selection of major game studios, publishers, etc.:
 * [Cendric](https://github.com/tizian/Cendric2) - Platformer-RPG in a fantasy setting with puzzle elements.
 * [Chasm](https://github.com/atisharma/chasm) - Open-source generative text adventure client with persistent world state, characters, and quests. Written in Python and TypeScript.
 * [Crystal Picnic](https://github.com/LibreGamesArchive/crystal-picnic) - Lighthearted and colourful tribute to the classic era of action RPGs. Created by [Libre Games](https://libregames.gitlab.io/)
+* [Daggerfall Unity](https://github.com/Interkarma/daggerfall-unity) - Open source recreation of Daggerfall in the Unity engine.
 * [Dungeon Crawl Stone Soup](https://github.com/crawl/crawl) - Single-player roguelike dungeon exploration game with a larger focus on combat compared to other popular roguelikes.
 * [Dungeon Monkey Eternal](https://github.com/jwvhewitt/dmeternal) - Party-based fantasy roguelike role-playing game.
 * [Egoboo](https://github.com/egoboo/egoboo) - Cool 3D dungeon crawling game in the spirit of NetHack.
+* [Falltergeist](https://github.com/falltergeist/falltergeist) - Opensource crossplatform Fallout 2 game engine written in C++ and SDL.
 * [Flare RPG](https://github.com/clintbellanger/flare-game) - Fantasy action RPG game with its own engine.
 * [Freeablo](https://github.com/wheybags/freeablo) - Open-source implementation of the Diablo I engine.
 * [Legend of Elya](https://github.com/Scottcjn/legend-of-elya-n64) - N64 homebrew tech demo with an AI NPC powered by a transformer running live inference on the MIPS R4300i CPU. Built with libdragon.
@@ -407,7 +409,9 @@ A selection of major game studios, publishers, etc.:
 * [NoEscapeGame](https://github.com/NezcafeGold/NoEscapeGame) - Roguelike game concept built for PC and mobile devices. Written in Unity.
 * [OpenEnroth](https://github.com/OpenEnroth/OpenEnroth) - Open reimplementation of Might and Magic 6 7 8 game engine. Written on C++. [Play it now!](https://github.com/OpenEnroth/OpenEnroth/releases)
 * [OpenMW](https://github.com/OpenMW/openmw) - Reimplementation of the Morrowind game engine.
+* [Open TES Arena](https://github.com/afritz1/OpenTESArena) - Open-source re-implementation of The Elder Scrolls: Arena.
 * [Overgrowth](https://github.com/WolfireGames/overgrowth) - Become an acrobatic ninja rabbit!
+* [REGoth](https://github.com/REGoth-project/REGoth-bs) - Reimplementation of Gothic I and II using modern technologies.
 * [Shattered Pixel Dungeon](https://github.com/00-Evan/shattered-pixel-dungeon) - Open source traditional roguelike dungeon crawler based on the source code of Pixel Dungeon by Watabou. [Play it now!](https://github.com/00-Evan/shattered-pixel-dungeon/releases)
 * [The Legend of Zelda: Mystery of Solarus DX](https://github.com/christopho/zsdx) - sequel to The Legend of Zelda: A Link to the Past released on the SNES, written in lua and created with the [Solarus](https://github.com/christopho/solarus) engine
 * [Tuxemon](https://github.com/Tuxemon/Tuxemon) - Pokemon inspired game
