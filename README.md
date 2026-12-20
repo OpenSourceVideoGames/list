@@ -539,6 +539,7 @@ A selection of major game studios, publishers, etc.:
 * [TripleA](https://github.com/triplea-game/triplea) - Turn based strategy game and board game engine, similar to Axis & Allies or Risk. 
 * [Unciv](https://github.com/yairm210/Unciv) - Open-source Android and desktop remake of Civilization V.
 * [Unknown Horizons](https://github.com/unknown-horizons/unknown-horizons) - 2D isometric RTS economic strategy game written in C++ & Python, built on the Flexible Isometric Free Engine.
+* [VCMI](https://github.com/vcmi/vcmi) - Open-source engine for Heroes of Might and Magic III.
 * [Voxeliq](https://github.com/raistlinthewiz/voxeliq) - Block-based game engine implementation developed with C#.
 * [Wargus](https://github.com/Wargus/wargus) - Wargus is a Warcraft2 Mod that allows you to play Warcraft2 with the Stratagus engine.
 * [Warzone 2100](https://github.com/Warzone2100/warzone2100) - Postnuclear realtime strategy.
