@@ -425,7 +425,7 @@ A selection of major game studios, publishers, etc.:
 * [Journey to the Center of Hawkthorne](https://github.com/hawkthorne/hawkthorne-journey) - This 2d platformer is based on Community's Digital Estate Planning episodebuilt using the LÖVE game engine.
 * [Mario-Level-1](https://github.com/justinmeister/Mario-Level-1) - First level of Super Mario Bros made with Python and Pygame.
 * [HFT Mario Party](https://github.com/amiruqdah/mario-party) - a remixed local multiplayer reimagining of the original Mario      Bros.
-* [Red Runner](https://github.com/BayatGames/RedRunner) - A free and open source platformer game. [Play it now!](https://bayat.itch.io/red-runner)
+* [Red Runner](https://github.com/BayatGames/RedRunner) - A free and open source platformer game. Written in Unity. [Play it now!](https://bayat.itch.io/red-runner)
 * [ReTux](https://github.com/retux-game/retux) - Platformer game inspired by SuperTux. [Play it now!](https://github.com/retux-game/retux/releases)
 * [Sky Engine](https://github.com/ilenburg/game-engine) - Custom engine 2D platform game made with OpenGL.
 * [Super Bombinhas](https://github.com/victords/super-bombinhas) - Retro platformer game. [Play it now!](https://github.com/victords/super-bombinhas/releases)
