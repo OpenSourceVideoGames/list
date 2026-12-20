@@ -287,6 +287,7 @@ A selection of major game studios, publishers, etc.:
 * [Antimatter Dimensions](https://github.com/IvarK/AntimatterDimensionsSourceCode) - Incremental idle game about making antimatter. [Play it now!](https://ivark.github.io/AntimatterDimensions/)
 * [Clicking Bad](https://github.com/nullism/clickingbad) - A drug lord clicking game. Some strategy, as the DEA or IRS may raid your nest egg. [Play it now!](http://clickingbad.nullism.com/).
 * [Particle Clicker](https://github.com/particle-clicker/particle-clicker) - Addictive incremental game that teaches players the history of high energy particle physics. [Play it now!](http://cern.ch/particle-clicker)
+* [Swarm Simulator](https://github.com/swarmsim/swarm) - Starting with only a few larvae and a small pile of meat, build a merciless swarm of trillions of giant alien bugs. [Play it now!](https://swarmsim.github.io/).
 * [Trimps](https://github.com/Trimps/Trimps.github.io) - Incremental idle game where tiny creatures gather resources and fight. [Play it now!](https://trimps.github.io/)
 
 ## Point and Click
