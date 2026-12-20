@@ -377,6 +377,7 @@ A selection of major game studios, publishers, etc.:
 * [Farbrausch demo tools](https://github.com/OpenSourceVideoGames/fr_public) - .kkrieger beta game in 96kb [Play it now!](https://web.archive.org/web/20100304155706/http://www.theprodukkt.com/kkrieger#20)
 * [Freedoom](https://github.com/freedoom/freedoom) - Free software FPS based on the classic Doom engine.
 * [GlPortal](https://github.com/GlPortal/glPortal) - A modern 3D game and engine with portals written in C++.
+* [GZDoom](https://github.com/coelckers/gzdoom) - A game engine and source port based on Doom.
 * [ioquake3](https://github.com/ioquake/ioq3) - The free software FPS engine that can be used to play Quake 3, or make your own game.
 * [iortcw](https://github.com/iortcw/iortcw) - Merge of ioquake3 features and fixes into the Return to Castle Wolfenstein code base.
 * [LWJake2](https://github.com/flibitijibibo/LWJake2) - LWJGL port of Quake 2.
