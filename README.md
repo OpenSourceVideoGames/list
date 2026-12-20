@@ -679,6 +679,7 @@ A selection of major game studios, publishers, etc.:
 * [Flare](https://github.com/clintbellanger/flare-engine) - Free/Libre Action Roleplaying Engine.
 * [Flashpunk](https://github.com/Draknek/FlashPunk) - Free ActionScript 3 library designed for developing 2D Flash games.
 * [Flixel](https://github.com/AdamAtomic/flixel) - Game-making library written entirely in ActionScript 3.
+* [FreeBoardGame.org](https://github.com/freeboardgame/FreeBoardGame.org) - FOSS platform for publishing boardgame.io games.
 * [GameJS](https://github.com/gamejs/gamejs) - GameJs is a JavaScript library for writing 2D games or other interactive graphic applications for the HTML Canvas inspired by PyGame.
 * [GamePlay](https://github.com/gameplay3d/GamePlay) - Cross-platform, C++ game framework/engine for creating 2D/3D mobile and desktop games.
 * [GDevelop](https://github.com/4ian/GD) - 🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.
