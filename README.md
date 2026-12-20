@@ -190,6 +190,7 @@ A selection of major game studios, publishers, etc.:
 ## Rhythm
 
 * [Bemuse](https://github.com/bemusic/bemuse) - Online rhythm game playing songs in [BMS](https://github.com/wcko87/beatoraja-english-guide/wiki/BMS-Overview) format. [Play it now!](https://bemuse.ninja/)
+* [Friday Night Funkin'](https://github.com/FunkinCrew/Funkin) - Friday Night Funkin' is an insanely popular and addicting rhythm game that puts you in the shoes of the Boyfriend, who has to rap his way through enemies to be able to date the Girlfriend. [Play it now!](https://ninja-muffin24.itch.io/funkin).
 
 ## FPS
 
