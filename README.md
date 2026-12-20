@@ -657,6 +657,7 @@ A selection of major game studios, publishers, etc.:
 * [No One Lives Forever](https://github.com/osgcc/no-one-lives-forever) - Source only for the Windows version of Monolith's acclaimed 3d FPS, The Operative: No One Lives Forever.
 * [No One Lives Forever 2](https://github.com/wilkie/no-one-lives-forever-2) - Source only for the Windows version of Monolith's 3d FPS sequel, No One Lives Forever 2: A Spy in H.A.R.M.'s Way.
 * [OpenJK](https://github.com/JACoders/OpenJK) - Community maintained fork of Jedi Academy and Jedi Outcast development.
+* [Penumbra: Overture](https://github.com/FrictionalGames/PenumbraOverture) - Source code of Frictional Games' first-person horror game, built on the HPL1 Engine.
 * [Prince of Persia](https://github.com/jmechner/Prince-of-Persia-Apple-II) - Source code for the original Prince of Persia game that was written on the Apple II, in 6502 assembly language, between 1985-89.
 * [Rogue Legacy](https://github.com/flibitijibibo/RogueLegacy1) - Source code for Rogue Legacy 1.
 * [UFO RUN](https://github.com/Nextpeer/Nextpeer-UFORUN) - Real time multiplayer with Nextpeer.
