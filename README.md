@@ -329,6 +329,7 @@ A selection of major game studios, publishers, etc.:
 * [Hypersomnia](https://github.com/TeamHypersomnia/Hypersomnia) - Competitive top-down shooter with extreme dynamics and pixely nostalgia. Has a built-in map editor. [Play it now!](https://play.hypersomnia.io/)
 * [Man of Steel](https://github.com/ProdiG66/ManOfSteel) - Open-source Unreal Engine 5 prototype featuring Superman gameplay mechanics like flight, heat vision, and basic combat.
 * [OpenLiberty](https://github.com/openfw-game/OpenLiberty) - Open-world game on the Godot Engine that aims to reimplement Grand Theft Auto III by loading the original game files at runtime. Requires a copy of GTA III.
+* [OpenOMF](https://github.com/omf2097/openomf) - Open-source remake of the classic fighting game One Must Fall 2097. [Play it now!](https://openomf.org/)
 * [OpenTomb](https://github.com/opentomb/OpenTomb) - An open-source Tomb Raider 1-5 engine remake.
 
 ## Arcade
@@ -388,6 +389,7 @@ A selection of major game studios, publishers, etc.:
 * [Turtle Arena](https://github.com/Turtle-Arena/turtle-arena-code) - Third-person action game using the Spearmint engine.
 * [Unvanquished](https://github.com/Unvanquished/Unvanquished) - Fast-paced, futuristic FPS with RTS elements.
 * [Urban Terror](https://github.com/FrozenSand/ioq3-for-UrbanTerror-4) - Free multiplayer first person shooter that will run on any Quake III Arena compatible engine. The game data is freeware and distributed separately.
+* [UZDoom](https://github.com/UZDoom/UZDoom) - Feature-centric source port for all Doom engine games, based on GZDoom, with an advanced renderer and powerful scripting capabilities.
 * [vkQuake](https://github.com/Novum/vkQuake) - Vulkan Quake port based on QuakeSpasm.
 * [vkQuake2](https://github.com/kondrak/vkQuake2) - id Software's Quake 2 v3.21 with mission packs and Vulkan support (Windows, Linux, macOS, FreeBSD, Raspberry Pi 4).
 * [Warsow](https://github.com/Warsow/qfusion) - Fast-paced FPS in a futuristic cartoonish world.
@@ -412,6 +414,7 @@ A selection of major game studios, publishers, etc.:
 * [Chasm](https://github.com/atisharma/chasm) - Open-source generative text adventure client with persistent world state, characters, and quests. Written in Python and TypeScript.
 * [Crystal Picnic](https://github.com/LibreGamesArchive/crystal-picnic) - Lighthearted and colourful tribute to the classic era of action RPGs. Created by [Libre Games](https://libregames.gitlab.io/)
 * [Daggerfall Unity](https://github.com/Interkarma/daggerfall-unity) - Open source recreation of Daggerfall in the Unity engine.
+* [DRL](https://github.com/chaosforgeorg/drl) - Fast and furious coffee-break roguelike heavily inspired by Doom by id Software. Written in Free Pascal.
 * [Dungeon Crawl Stone Soup](https://github.com/crawl/crawl) - Single-player roguelike dungeon exploration game with a larger focus on combat compared to other popular roguelikes.
 * [Dungeon Monkey Eternal](https://github.com/jwvhewitt/dmeternal) - Party-based fantasy roguelike role-playing game.
 * [Egoboo](https://github.com/egoboo/egoboo) - Cool 3D dungeon crawling game in the spirit of NetHack.
@@ -482,6 +485,7 @@ A selection of major game studios, publishers, etc.:
 ## Programming
 
 * [CengBall](https://github.com/eckucukoglu/cengball) - Soccer programming game with 2D simulation.
+* [Much Assembly Required](https://github.com/simon987/Much-Assembly-Required) - Program the 8086-like microprocessor of a robot in a grid-based multiplayer world.
 * [Swarm](https://github.com/swarm-game/swarm) - Resource gathering + programming game. If you know Haskell or into functional programming this is for you!
 
 ## Sandbox
