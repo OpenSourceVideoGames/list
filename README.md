@@ -499,11 +499,11 @@ A selection of major game studios, publishers, etc.:
 * [Colobot](https://github.com/colobot/colobot) - A real-time strategy game with programmable bots.
 * [CorsixTH](https://github.com/CorsixTH/CorsixTH) - Clone of Theme Hospital.
 * [Curse of War](https://github.com/a-nikolaev/curseofwar) - Fast-paced action strategy game with ncurses and SDL frontends.
-* [FHeroes 2](https://github.com/ihhub/fheroes2) - fheroes2 is a recreation of Heroes of Might and Magic II game engine.
+* [fheroes2](https://github.com/ihhub/fheroes2) - Recreation of the Heroes of Might and Magic II game engine.
 * [FreeCol](https://github.com/FreeCol/freecol) - Turn-based strategy game based on Colonization, similar to Civilization, where the objective is to create an independent nation.
 * [Harris](https://github.com/ec429/harris) - Strategy game based around the actions of RAF Bomber Command in the Second World War.
 * [Hedgewars](https://github.com/hedgewars/hw) - A turn based strategy, artillery, action and comedy game.
-* [JA2-Stracciatella](https://github.com/ja2-stracciatella/ja2-stracciatella) - A re-implementation of Jagged Alliance 2, a turn based tactical role-playing squad combat game.
+* [JA2 Stracciatella](https://github.com/ja2-stracciatella/ja2-stracciatella) - A re-implementation of Jagged Alliance 2, a turn based tactical role-playing squad combat game.
 * [KaM Remake](https://github.com/Kromster80/kam_remake) - RTS game remake of “Knights and Merchants”  written in Delphi from scratch.
 * [KeeperRL](https://github.com/miki151/keeperrl) - Roguelike dungeon builder inspired by Dwarf Fortress.
 * [Last Colony](https://github.com/adityaravishankar/last-colony) - RTS game with both a single player campaign mode as well as a multiplayer mode, created entirely in HTML5 and JavaScript. [Play it now!](http://www.adityaravishankar.com/projects/games/lastcolony/)
@@ -515,7 +515,7 @@ A selection of major game studios, publishers, etc.:
 * [OpenE2140](https://github.com/OpenE2140/OpenE2140) - Remake of Earth 2140 based on [the OpenRA engine](https://github.com/OpenRA/OpenRA). [Play it now!](https://github.com/OpenE2140/OpenE2140/releases)
 * [OpenFodder](https://github.com/OpenFodder/openfodder) - Open-source implementation of Cannon Fodder
 * [OpenKrush](https://github.com/IceReaper/OpenKrush) - Remake of KKnD (Krush, Kill 'n' Destroy) and KKnD2 based on [the OpenRA engine](https://github.com/OpenRA/OpenRA). [Play it now!](https://github.com/IceReaper/OpenKrush/releases)
-* [Open Loco](https://github.com/OpenLoco/OpenLoco) - An open source re-implementation of Chris Sawyer's Locomotion.
+* [OpenLoco](https://github.com/OpenLoco/OpenLoco) - An open source re-implementation of Chris Sawyer's Locomotion.
 * [OpenRA](https://github.com/OpenRA/OpenRA) - Open-source implementation of the Red Alert engine using .NET/mono and OpenGL. Runs on Windows, Linux and OSX.
 * [OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) - Open source recreation of Rollercoaster Tycoon 2.
 * [Open Realm of Stars](https://github.com/tuomount/Open-Realms-of-Stars) - Open source 4X strategy game.
