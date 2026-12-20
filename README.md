@@ -77,6 +77,7 @@ A selection of major game studios, publishers, etc.:
 
 * [3D Hartwing Chess Set](https://github.com/juliangarnier/3D-Hartwig-chess-set) - 3D chess game done in HTML/CSS/JS. [Play it now!](http://codepen.io/juliangarnier/full/BsIih)
 * [AI Five Powers: 1942](https://github.com/hayneian000/five-powers-ai) - Browser strategy board game inspired by Axis & Allies, with 1942 Second Edition rules, hot-seat multiplayer and LLM-driven AI opponents. Unofficial fan project, not affiliated with Hasbro or Avalon Hill. [Play it now!](https://hayneian000.github.io/five-powers-ai/)
+* [Android: Netrunner](https://github.com/mtgred/netrunner) - A two-player Living Card Game (LCG) set in a dystopian, cyberpunk future written in Clojure and Clojurescript. [Play it now!](http://www.jinteki.net/).
 * [c4](https://github.com/kenrick95/c4) - Connect Four game, with AI, in HTML/CSS/JS. [Play it now!](https://kenrick95.github.io/c4/)
 * [Checkers](https://github.com/codethejason/checkers) - Checkers in JavaScript, play against the computer. [Play it now!](http://codethejason.github.io/checkers/index.html)
 * [Chessmata](https://github.com/metavert-io/chessmata) - Open-source multiplayer chess platform for humans and AI agents, with real-time WebSocket gameplay, Elo-based matchmaking, 3D browser board (Three.js), MCP server, and UCI-compatible CLI. Built with Go and React. [Play it now!](https://chessmata.metavert.io)
