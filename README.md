@@ -328,6 +328,7 @@ A selection of major game studios, publishers, etc.:
 ## Action
 * [Hypersomnia](https://github.com/TeamHypersomnia/Hypersomnia) - Competitive top-down shooter with extreme dynamics and pixely nostalgia. Has a built-in map editor. [Play it now!](https://play.hypersomnia.io/)
 * [Man of Steel](https://github.com/ProdiG66/ManOfSteel) - Open-source Unreal Engine 5 prototype featuring Superman gameplay mechanics like flight, heat vision, and basic combat.
+* [One Must Fall 2097 Remake](https://github.com/omf2097/openomf) - An open source remake of the classic fighting game One Must Fall 2097. [Play it now!](http://www.openomf.org)
 * [OpenLiberty](https://github.com/openfw-game/OpenLiberty) - Open-world game on the Godot Engine that aims to reimplement Grand Theft Auto III by loading the original game files at runtime. Requires a copy of GTA III.
 * [OpenTomb](https://github.com/opentomb/OpenTomb) - An open-source Tomb Raider 1-5 engine remake.
 
@@ -413,6 +414,7 @@ A selection of major game studios, publishers, etc.:
 * [Chasm](https://github.com/atisharma/chasm) - Open-source generative text adventure client with persistent world state, characters, and quests. Written in Python and TypeScript.
 * [Crystal Picnic](https://github.com/LibreGamesArchive/crystal-picnic) - Lighthearted and colourful tribute to the classic era of action RPGs. Created by [Libre Games](https://libregames.gitlab.io/)
 * [Daggerfall Unity](https://github.com/Interkarma/daggerfall-unity) - Open source recreation of Daggerfall in the Unity engine.
+* [Doom the Roguelike](https://github.com/chaosforgeorg/drl) - A fast and furious coffee-break roguelike game heavily inspired by the popular FPS game Doom by id Software.
 * [Dungeon Crawl Stone Soup](https://github.com/crawl/crawl) - Single-player roguelike dungeon exploration game with a larger focus on combat compared to other popular roguelikes.
 * [Dungeon Monkey Eternal](https://github.com/jwvhewitt/dmeternal) - Party-based fantasy roguelike role-playing game.
 * [Egoboo](https://github.com/egoboo/egoboo) - Cool 3D dungeon crawling game in the spirit of NetHack.
@@ -483,6 +485,7 @@ A selection of major game studios, publishers, etc.:
 ## Programming
 
 * [CengBall](https://github.com/eckucukoglu/cengball) - Soccer programming game with 2D simulation.
+* [Much Assembly Required](https://github.com/simon987/Much-Assembly-Required) - Program the 8086-like microprocessor of a robot in a grid-based multiplayer world. [Play it now!](https://muchassemblyrequired.com/)
 * [Swarm](https://github.com/swarm-game/swarm) - Resource gathering + programming game. If you know Haskell or into functional programming this is for you!
 
 ## Sandbox
