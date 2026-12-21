@@ -231,6 +231,7 @@ A selection of major game studios, publishers, etc.:
 * [3d.city](https://github.com/lo-th/3d.city) - 3d city builder game. [Play it now!](http://lo-th.github.io/3d.city/index.html)
 * [Blk Game](https://github.com/morozd/blk-game) - Multiplayer Javascript/WebGL voxel world game demo. [Play it now!](http://benvanik.github.io/blk-game/)
 * [Cube Engine](https://github.com/Nurgak/Cube-engine) - 3D engine completely written in HTML5 without OpenGL. [Play it now!](http://nurgak.github.io/Cube-engine/)
+* [Metacube](https://github.com/metacube-games/metacube.games) - Multiplayer voxel game where everyone mines the same world of 16.7 million cubes, made with Three.js and a C++/WebAssembly meshing engine. [Play it now!](https://play.metacube.games/?utm_source=osvg-list)
 * [Project Cube](https://github.com/B-Train04/Project-Cube) - Voxel game based on Minecraft made with HTML5. [Play it now!](https://b-train04.github.io/Project-Cube/projectCube/index.html)
 * [Robot Rooms](https://github.com/architsch/youngjin/tree/main/robot-rooms) - Multiplayer voxel sandbox world of rooms to build, explore and chat in, made with Three.js. [Play it now!](https://app.thingspool.net/?ref=osvg-list)
 * [Sandboxels](https://github.com/R74nCom/sandboxels) - Falling-sand experimentation game with over 500 materials to play with. [Play it now!](https://sandboxels.r74n.com/)
