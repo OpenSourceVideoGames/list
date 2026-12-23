@@ -218,6 +218,7 @@ A selection of major game studios, publishers, etc.:
 * [Freeciv-web](https://github.com/freeciv/freeciv-web) - An turn-based strategy game implemented in HTML5.
 * [Granada](https://github.com/amado2k5/islam-museum) - Granada: The Last Kingdom of al-Andalus, a free open-source browser strategy game. Steward a Nasrid valley for a year, managing water, harvest and market to survive the winter. Developed with AI assistance. [Play it now!](https://games.islam.museum/granada/?lang=en)
 * [Hexa Battle](https://github.com/itajaja/hb) - A turn based dungeon crawler written with Typescript, using React and SVG. [Play it now!](http://giacomotag.io/hb/)
+* * [Primordial](https://github.com/kroy3/primordial-app) - Turn-based 3D evolution game, from the first cells to today, based on real phage experiments. Made with Three.js. [Play it now!](https://kroy3.github.io/primordial-app/)
 * [Rapid Dominance](https://github.com/wenta/rapid-dominance) - Open source turn-based strategy game. Clone of the Enemy Flag. [Play it now!](https://wenta.github.io/rapid-dominance/)
 * [Tower Defense](https://github.com/Casmo/tower-defense) - 3D Tower Defense build with Three.js in HTML5.
 
