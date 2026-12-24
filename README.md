@@ -215,6 +215,7 @@ A selection of major game studios, publishers, etc.:
 ## Strategy
 * [Ancient Beast](https://github.com/FreezingMoon/AncientBeast) - Materialize and control beasts in order to defeat your opponents! [Play it now!](http://ancientbeast.com)
 * [Command & Conquer](https://github.com/adityaravishankar/command-and-conquer) - Clone of the popular RTS. [Play it now!](http://www.adityaravishankar.com/projects/games/command-and-conquer/)
+* [Doomsday: The Droplet](https://github.com/cpan42/droplet2000) - Pilot a single probe or coordinate the escape of 2,000 warships in a real-time strategy game inspired by The Dark Forest. [Play it now!](https://droplet2000.com/)
 * [Freeciv-web](https://github.com/freeciv/freeciv-web) - An turn-based strategy game implemented in HTML5.
 * [Granada](https://github.com/amado2k5/islam-museum) - Granada: The Last Kingdom of al-Andalus, a free open-source browser strategy game. Steward a Nasrid valley for a year, managing water, harvest and market to survive the winter. Developed with AI assistance. [Play it now!](https://games.islam.museum/granada/?lang=en)
 * [Hexa Battle](https://github.com/itajaja/hb) - A turn based dungeon crawler written with Typescript, using React and SVG. [Play it now!](http://giacomotag.io/hb/)
