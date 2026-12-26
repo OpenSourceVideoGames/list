@@ -426,6 +426,7 @@ A selection of major game studios, publishers, etc.:
 * [Freeablo](https://github.com/wheybags/freeablo) - Open-source implementation of the Diablo I engine.
 * [Legend of Elya](https://github.com/Scottcjn/legend-of-elya-n64) - N64 homebrew tech demo with an AI NPC powered by a transformer running live inference on the MIPS R4300i CPU. Built with libdragon.
 * [Monster RPG 2](https://github.com/LibreGamesArchive/monster-rpg-2) - Turn-based J-RPG in a fantasy universe. [Libre Games](https://libregames.gitlab.io/)
+* [Naev](https://codeberg.org/naev/naev) - 2D space trading and combat game with an open-ended universe to explore.
 * [NetHack](https://github.com/NetHack/NetHack) - Single-player roguelike dungeon exploration game and one of the most popular games in its genre.
 * [NoEscapeGame](https://github.com/NezcafeGold/NoEscapeGame) - Roguelike game concept built for PC and mobile devices. Written in Unity.
 * [OpenEnroth](https://github.com/OpenEnroth/OpenEnroth) - Open reimplementation of Might and Magic 6 7 8 game engine. Written on C++. [Play it now!](https://github.com/OpenEnroth/OpenEnroth/releases)
