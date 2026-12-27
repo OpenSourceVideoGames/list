@@ -110,6 +110,7 @@ A selection of major game studios, publishers, etc.:
 * [Asteroids](http://github.com/dmcinnes/HTML5-Asteroids) - Pure JavaScript asteroids. [Play it now!](http://dougmcinnes.com/html-5-asteroids/)
 * [Avabranch](https://github.com/Zolmeister/avabranch) - GitHub Game Off 2012 entry. [Play it now!](http://avabranch.zolmeister.com/)
 * [Ball And Wall](https://github.com/budnix/ball-and-wall) - Pure JavaScript arkanoid style game. [Play it now!](http://ballandwall.com/)
+* [Blood Games](https://github.com/dpraanav558-glitch/blood-games) - 20 small arcade games with 100 levels each and high scores. [Play it now!](https://blood-games.pranavdhabale.workers.dev)
 * [Breakout](https://github.com/Couchfriends/breakout) - Breakout multiplayer with HTML5.
 * [CanyonRunner](https://github.com/zackproser/CanyonRunner) - A complete HTML5 game using the Phaser framework. Playable, buildable, and published as a tutorial for other game developers. JavaScript.
 * [Captain Rogers](https://github.com/EnclaveGames/Captain-Rogers) - Captain Rogers: Asteroid Belt of Sirius - HTML5 mobile game created using ImpactJS. [Play it now!](http://enclavegames.com/games/captain-rogers/)
