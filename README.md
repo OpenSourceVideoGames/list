@@ -181,6 +181,7 @@ A selection of major game studios, publishers, etc.:
 * [Space-Shooter](https://github.com/Couchfriends/Space-Shooter) - A classic shoot'em up space shooter build in HTML5 with multiplayer. [Play it now!](http://couchfriends.com/games/5)
 * [Spashal](https://github.com/MrRar/spashal) - Danger lurks around every corner in space. [Play it now!](http://mrrar.github.io/spashal/)
 * [Square Off!](https://github.com/ScriptaGames/SquareOff/) - multiplayer 1v1 air-hockey style game, place squares to deflect the ball. [Play it now!](http://sqoff.com/)
+* [Steady Hands Classic Edition](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic) - Guide tweezers and lift ten pieces without touching the rim. Built with JavaScript and Three.js. [Play it now!](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/)
 * [Super Mario Bros](https://github.com/martindrapeau/backbone-game-engine) - Super Mario Bros level one written with Backbone Game Engine. [Play it now!](http://martindrapeau.github.io/backbone-game-engine/super-mario-bros/index.html)
 * [Survivor](https://github.com/scottschiller/SURVIVOR) - Playable HTML + CSS + JavaScript remake of a space-based "shoot-'em-up" arcade game for Atari / Commodore 64 from 1982, including a level editor and design tool. [Play it now!](http://www.schillmania.com/survivor/)
 * [T-Rex Runner](https://github.com/wayou/t-rex-runner) - The Chrome offline dinosaur game, rebuilt in HTML5. [Play it now!](https://wayou.github.io/t-rex-runner/)
