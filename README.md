@@ -539,6 +539,7 @@ A selection of major game studios, publishers, etc.:
 * [Harris](https://github.com/ec429/harris) - Strategy game based around the actions of RAF Bomber Command in the Second World War.
 * [Hedgewars](https://github.com/hedgewars/hw) - A turn based strategy, artillery, action and comedy game.
 * [JA2 Stracciatella](https://github.com/ja2-stracciatella/ja2-stracciatella) - A re-implementation of Jagged Alliance 2, a turn based tactical role-playing squad combat game.
+* [Julius](https://github.com/bvschaik/julius) - Open source re-implementation of Caesar III, the Roman city-building strategy game. [Play it now!](https://github.com/bvschaik/julius/releases)
 * [KaM Remake](https://github.com/Kromster80/kam_remake) - RTS game remake of “Knights and Merchants”  written in Delphi from scratch.
 * [KeeperRL](https://github.com/miki151/keeperrl) - Roguelike dungeon builder inspired by Dwarf Fortress.
 * [Last Colony](https://github.com/adityaravishankar/last-colony) - RTS game with both a single player campaign mode as well as a multiplayer mode, created entirely in HTML5 and JavaScript. [Play it now!](http://www.adityaravishankar.com/projects/games/lastcolony/)
