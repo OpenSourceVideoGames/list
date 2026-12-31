@@ -530,6 +530,7 @@ A selection of major game studios, publishers, etc.:
 ## Strategy
 
 * [0 A.D.](https://github.com/0ad/0ad) - 3D RTS similar to Age of Empires II
+* [Augustus](https://github.com/bvschaik/augustus) - Enhanced open source re-implementation of Caesar III, the Roman city-building game, with new gameplay features. Written in C.
 * [Beyond All Reason](https://github.com/beyond-all-reason/Beyond-All-Reason) - Open-source RTS built on top of the Recoil RTS engine. Written in Lua. [Play it now!](https://www.beyondallreason.info/download)
 * [Caesaria](https://github.com/dalerank/caesaria-game) - Remake of the popular citybuilder and economic sim Caesar III.
 * [Colobot](https://github.com/colobot/colobot) - A real-time strategy game with programmable bots.
