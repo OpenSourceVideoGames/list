@@ -549,6 +549,7 @@ A selection of major game studios, publishers, etc.:
 * [OpenDungeons](https://github.com/OpenDungeons/OpenDungeons) - Open source game inspired by Dungeon Keeper - Dark, damp and dangerous...
 * [OpenE2140](https://github.com/OpenE2140/OpenE2140) - Remake of Earth 2140 based on [the OpenRA engine](https://github.com/OpenRA/OpenRA). [Play it now!](https://github.com/OpenE2140/OpenE2140/releases)
 * [OpenFodder](https://github.com/OpenFodder/openfodder) - Open-source implementation of Cannon Fodder
+* [OpenHV](https://github.com/OpenHV/OpenHV) - Open source pixel-art science-fiction real-time strategy game with a single-player campaign and online multiplayer, built on the OpenRA engine. Written in C#. [Play it now!](https://www.openhv.net/)
 * [OpenKrush](https://github.com/IceReaper/OpenKrush) - Remake of KKnD (Krush, Kill 'n' Destroy) and KKnD2 based on [the OpenRA engine](https://github.com/OpenRA/OpenRA). [Play it now!](https://github.com/IceReaper/OpenKrush/releases)
 * [OpenLoco](https://github.com/OpenLoco/OpenLoco) - An open source re-implementation of Chris Sawyer's Locomotion.
 * [OpenRA](https://github.com/OpenRA/OpenRA) - Open-source implementation of the Red Alert engine using .NET/mono and OpenGL. Runs on Windows, Linux and OSX.
